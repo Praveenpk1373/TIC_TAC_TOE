@@ -28,7 +28,7 @@ function App() {
   }, []);
 
   const fetchScores = async () => {
-    const res = await axios.get("http://localhost:8080/game/all");
+    const res = await axios.get("https://tic-tac-toe-1-kre7.onrender.com/game/all");
     setScores(res.data);
   };
 
@@ -93,7 +93,7 @@ function App() {
   };
 
   const saveResult = async (result) => {
-    await axios.post("http://localhost:8080/game/save", {
+    await axios.post("https://tic-tac-toe-1-kre7.onrender.com/game/all", {
       playerX: playerX,
       playerO: "AI",
       winner: result,
